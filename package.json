@@ -1,0 +1,19 @@
+{
+  "name": "synapse-intl",
+  "version": "1.0.0",
+  "description": "",
+  "main": ".eleventy.js",
+  "scripts": {
+		"start": "npx eleventy --serve"
+	},
+  "repository": {
+    "type": "git",
+    "url": "git@github-personal:synapse-alcance/synapse-intl.git"
+  },
+  "keywords": [],
+  "author": "André Carvalhais",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
